@@ -56,6 +56,17 @@ export function Footer() {
             © {new Date().getFullYear()} {organization.workingName}. Prototype preview —
             content &amp; imagery provisional.
           </p>
+          <p className="mt-4 text-xs text-ivory/50">
+            Made by{" "}
+            <a
+              href="https://larpin.now"
+              target="_blank"
+              rel="noopener"
+              className="rounded font-semibold tracking-wide text-ivory/70 underline-offset-4 transition-colors hover:text-gold-soft hover:underline focus-visible:text-gold-soft"
+            >
+              LARPIN<span className="sr-only"> (opens in a new tab)</span>
+            </a>
+          </p>
         </div>
       </Reveal>
     </footer>
